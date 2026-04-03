@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: hsl(30, 38%, 92%);
+}
+.card {
+  height: 470px;
+  width: 600px;
+  background-color: white;
+  display: flex;
+  border-radius: 10px;
+}
+.photo {
+  background-image: url(./images/image-product-mobile.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 50%;
+  border-radius: 10px 0px 0px 10px;
+}
+.info {
+  padding: 20px;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+p {
+  color: hsl(228, 12%, 48%);
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 25px;
+}
+span {
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+  font-size: 15px;
+  margin: 20px;
+}
+h2 {
+  color: hsl(158, 36%, 37%);
+  font-size: 35px;
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+button {
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  height: 50px;
+  width: 230px;
+  border-radius: 10px;
+  border: none;
+  font-size: 17px;
+  font-weight: 550;
+  align-self: center;
+}
+h1 {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+#word {
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
